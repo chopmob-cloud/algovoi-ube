@@ -533,3 +533,10 @@ here; only small quoted fragments for clause references.
 The optional `[layer0]` extra depends on `pqcrypto` (Apache-2.0, Backbone
 Authors) and `jcs` (Apache-2.0, Titusz Pan), and transitively on `cffi`
 (MIT-0). Full attribution is in `THIRD-PARTY-NOTICES`.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+<!-- related:end -->
