@@ -537,6 +537,14 @@ Authors) and `jcs` (Apache-2.0, Titusz Pan), and transitively on `cffi`
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): Standalone reference verifier for AlgoVoi selective-disclosure audit bundles
+- [`algovoi-crest-joint-harness`](https://github.com/chopmob-cloud/algovoi-crest-joint-harness): AlgoVoi x Crest joint conformance harness (joint-harness-v0)
+- [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): Two outside readers for Probity AI's evidence corpora
+- [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): Offline verifier and byte-pinned conformance vectors for the refund and receipt binding case
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): Cryptographic verifier for AlgoVoi JWS compliance receipts
+- [`algovoi-vcs`](https://github.com/chopmob-cloud/algovoi-vcs): AlgoVoi Verifiable Compliance Suite — public documentation and addon interfaces
 <!-- related:end -->
